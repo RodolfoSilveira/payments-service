@@ -4,6 +4,7 @@ import { PaymentsQueueService } from './payments-queue/payments-queue.service';
 import { PaymentConsumerService } from './payment-consumer/payment-consumer.service';
 import { DlqService } from './dlq/dlq.service';
 import { DlqController } from './dlq/dlq.controller';
+import { MetricsController } from './metrics/metrics.controller';
 
 @Module({
   providers: [
@@ -18,6 +19,6 @@ import { DlqController } from './dlq/dlq.controller';
     PaymentConsumerService,
     DlqService,
   ],
-  controllers: [DlqController],
+  controllers: [DlqController, MetricsController],
 })
 export class EventsModule {}
